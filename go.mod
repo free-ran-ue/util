@@ -7,7 +7,7 @@ require (
 	github.com/free-ran-ue/free-ran-ue/v2 v2.7.1
 	github.com/free5gc/nas v1.3.1
 	github.com/free5gc/ngap v1.2.0
-	github.com/free5gc/openapi v1.3.0
+	github.com/free5gc/openapi v1.3.1
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-playground/assert v1.2.1
 	github.com/go-playground/assert/v2 v2.2.0
